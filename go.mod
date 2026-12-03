@@ -3,7 +3,7 @@ module github.com/IBM/csi-volume-group
 go 1.26.11
 
 require (
-	github.com/container-storage-interface/spec v1.12.0
+	github.com/container-storage-interface/spec v1.14.0
 	google.golang.org/grpc v1.83.2
 	google.golang.org/protobuf v1.36.11
 )
