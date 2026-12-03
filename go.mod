@@ -5,7 +5,7 @@ go 1.26.11
 require (
 	github.com/container-storage-interface/spec v1.12.0
 	google.golang.org/grpc v1.83.2
-	google.golang.org/protobuf v1.36.11
+	google.golang.org/protobuf v1.36.12
 )
 
 require (
